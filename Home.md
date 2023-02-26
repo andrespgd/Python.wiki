@@ -10,5 +10,3 @@ enter your name and then click the f5 key and
 then on the left side of the screen there
 
 should be something like: your name
-
-![funny monkey](https://delphi-books.com/covers/150x0/Delphi-GUI-programming-with-FireMonkey.jpg)
